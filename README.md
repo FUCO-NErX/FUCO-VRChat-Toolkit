@@ -46,7 +46,7 @@ FUCO 当前公开版本免费使用。
 
 赞助资金主要用于 AI Token、开发工具、软件测试及后续维护。
 
-爱发电主页：[点击支持 FUCO](https://afdian.com/p/e33daf98fc5b11f19c7d525400c8052f)
+爱发电主页：https://ifdian.net/a/FUCONErX
 
 ## 🛠️ 开发计划
 
